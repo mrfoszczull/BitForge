@@ -11,6 +11,7 @@ set(TESTS
     wav
     elf
     pe
+    format_detect
 )
 
 foreach(test IN LISTS TESTS)
